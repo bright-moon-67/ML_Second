@@ -1,0 +1,15 @@
+{
+  "train_raw": 720,
+  "test": 210,
+  "matched_images": 210,
+  "excluded_tracks": 7,
+  "train_clean": 510,
+  "overlap_after": 0,
+  "train_tracks": 17,
+  "test_tracks": 7,
+  "classes": [
+    0,
+    23
+  ],
+  "manifest_sha256": "0dc661a893a04b5d397cbb4f8d849151c9a789f68a1268958816000f40a0323b"
+}

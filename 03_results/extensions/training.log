@@ -1,0 +1,235 @@
+cuda 1.10.1+cu113
+Start 2 single_k5_s0_CNN 320
+Done single_k5_s0_CNN seconds 8.61 acc 0.6571 F1 0.5800
+Start 2 single_k5_s0_FlexMatch 320
+Done single_k5_s0_FlexMatch seconds 3.11 acc 0.4857 F1 0.4463
+Start 2 spread_k5_s0_CNN 320
+Done spread_k5_s0_CNN seconds 2.17 acc 0.7381 F1 0.7140
+Start 2 spread_k5_s0_FlexMatch 320
+Done spread_k5_s0_FlexMatch seconds 3.20 acc 0.6048 F1 0.6022
+Start 2 random_k1_s0_Fixed95 320
+Done random_k1_s0_Fixed95 seconds 3.39 acc 0.6000 F1 0.5280
+Start 2 random_k1_s0_AcceptAll 320
+Done random_k1_s0_AcceptAll seconds 3.11 acc 0.2905 F1 0.2297
+Start 2 random_k5_s0_Fixed95 320
+Done random_k5_s0_Fixed95 seconds 3.17 acc 0.6667 F1 0.5957
+Start 2 random_k5_s0_AcceptAll 320
+Done random_k5_s0_AcceptAll seconds 2.97 acc 0.7857 F1 0.7544
+Start 2 random_k10_s0_Fixed95 320
+Done random_k10_s0_Fixed95 seconds 2.95 acc 0.9286 F1 0.9048
+Start 2 random_k10_s0_AcceptAll 320
+Done random_k10_s0_AcceptAll seconds 3.16 acc 0.6810 F1 0.6284
+Start 2 random_k30_s0_Fixed95 320
+Done random_k30_s0_Fixed95 seconds 3.17 acc 0.9286 F1 0.9048
+Start 2 random_k30_s0_AcceptAll 320
+Done random_k30_s0_AcceptAll seconds 3.02 acc 0.9286 F1 0.9048
+Start 2 random_k60_s0_Fixed95 320
+Done random_k60_s0_Fixed95 seconds 2.97 acc 0.9333 F1 0.9117
+Start 2 random_k60_s0_AcceptAll 320
+Done random_k60_s0_AcceptAll seconds 2.77 acc 0.9286 F1 0.9048
+Start 2 full_kall_s0_CNN 320
+Done full_kall_s0_CNN seconds 2.16 acc 0.9143 F1 0.8835
+Start 2 single_k5_s1_CNN 320
+Done single_k5_s1_CNN seconds 2.28 acc 0.5952 F1 0.5884
+Start 2 single_k5_s1_FlexMatch 320
+Done single_k5_s1_FlexMatch seconds 2.77 acc 0.5762 F1 0.5762
+Start 2 spread_k5_s1_CNN 320
+Done spread_k5_s1_CNN seconds 2.06 acc 0.7762 F1 0.7491
+Start 2 spread_k5_s1_FlexMatch 320
+Done spread_k5_s1_FlexMatch seconds 2.69 acc 0.7000 F1 0.6476
+Start 2 random_k1_s1_Fixed95 320
+Done random_k1_s1_Fixed95 seconds 2.77 acc 0.2857 F1 0.2222
+Start 2 random_k1_s1_AcceptAll 320
+Done random_k1_s1_AcceptAll seconds 2.70 acc 0.2857 F1 0.2222
+Start 2 random_k5_s1_Fixed95 320
+Done random_k5_s1_Fixed95 seconds 2.86 acc 0.7619 F1 0.7392
+Start 2 random_k5_s1_AcceptAll 320
+Done random_k5_s1_AcceptAll seconds 2.72 acc 0.7190 F1 0.7055
+Start 2 random_k10_s1_Fixed95 320
+Done random_k10_s1_Fixed95 seconds 2.72 acc 0.9429 F1 0.9252
+Start 2 random_k10_s1_AcceptAll 320
+Done random_k10_s1_AcceptAll seconds 2.98 acc 0.6905 F1 0.6150
+Start 2 random_k30_s1_Fixed95 320
+Done random_k30_s1_Fixed95 seconds 3.14 acc 0.9429 F1 0.9252
+Start 2 random_k30_s1_AcceptAll 320
+Done random_k30_s1_AcceptAll seconds 2.97 acc 0.9429 F1 0.9252
+Start 2 random_k60_s1_Fixed95 320
+Done random_k60_s1_Fixed95 seconds 2.66 acc 0.9381 F1 0.9185
+Start 2 random_k60_s1_AcceptAll 320
+Done random_k60_s1_AcceptAll seconds 2.80 acc 0.9333 F1 0.9117
+Start 2 full_kall_s1_CNN 320
+Done full_kall_s1_CNN seconds 2.08 acc 0.9571 F1 0.9449
+Start 2 single_k5_s2_CNN 320
+Done single_k5_s2_CNN seconds 2.34 acc 0.5429 F1 0.5177
+Start 2 single_k5_s2_FlexMatch 320
+Done single_k5_s2_FlexMatch seconds 2.89 acc 0.6143 F1 0.5429
+Start 2 spread_k5_s2_CNN 320
+Done spread_k5_s2_CNN seconds 2.31 acc 0.7905 F1 0.7528
+Start 2 spread_k5_s2_FlexMatch 320
+Done spread_k5_s2_FlexMatch seconds 2.75 acc 0.6524 F1 0.5880
+Start 2 random_k1_s2_Fixed95 320
+Done random_k1_s2_Fixed95 seconds 2.70 acc 0.2857 F1 0.2222
+Start 2 random_k1_s2_AcceptAll 320
+Done random_k1_s2_AcceptAll seconds 3.17 acc 0.2857 F1 0.2222
+Start 2 random_k5_s2_Fixed95 320
+Done random_k5_s2_Fixed95 seconds 3.45 acc 0.4905 F1 0.4905
+Start 2 random_k5_s2_AcceptAll 320
+Done random_k5_s2_AcceptAll seconds 3.11 acc 0.5286 F1 0.5277
+Start 2 random_k10_s2_Fixed95 320
+Done random_k10_s2_Fixed95 seconds 2.72 acc 0.6667 F1 0.6630
+Start 2 random_k10_s2_AcceptAll 320
+Done random_k10_s2_AcceptAll seconds 2.77 acc 0.6238 F1 0.6207
+Start 2 random_k30_s2_Fixed95 320
+Done random_k30_s2_Fixed95 seconds 2.80 acc 0.9286 F1 0.9048
+Start 2 random_k30_s2_AcceptAll 320
+Done random_k30_s2_AcceptAll seconds 2.75 acc 0.9905 F1 0.9882
+Start 2 random_k60_s2_Fixed95 320
+Done random_k60_s2_Fixed95 seconds 2.75 acc 0.9429 F1 0.9252
+Start 2 random_k60_s2_AcceptAll 320
+Done random_k60_s2_AcceptAll seconds 2.75 acc 0.9238 F1 0.8978
+Start 2 full_kall_s2_CNN 320
+Done full_kall_s2_CNN seconds 2.28 acc 0.9476 F1 0.9319
+Start 2 single_k5_s3_CNN 320
+Done single_k5_s3_CNN seconds 2.08 acc 0.5143 F1 0.4875
+Start 2 single_k5_s3_FlexMatch 320
+Done single_k5_s3_FlexMatch seconds 2.74 acc 0.6238 F1 0.5581
+Start 2 spread_k5_s3_CNN 320
+Done spread_k5_s3_CNN seconds 2.11 acc 0.7238 F1 0.6993
+Start 2 spread_k5_s3_FlexMatch 320
+Done spread_k5_s3_FlexMatch seconds 2.83 acc 0.7381 F1 0.7230
+Start 2 random_k1_s3_Fixed95 320
+Done random_k1_s3_Fixed95 seconds 3.00 acc 0.3048 F1 0.2555
+Start 2 random_k1_s3_AcceptAll 320
+Done random_k1_s3_AcceptAll seconds 2.77 acc 0.2143 F1 0.2113
+Start 2 random_k5_s3_Fixed95 320
+Done random_k5_s3_Fixed95 seconds 2.97 acc 0.9381 F1 0.9185
+Start 2 random_k5_s3_AcceptAll 320
+Done random_k5_s3_AcceptAll seconds 2.76 acc 0.9095 F1 0.8762
+Start 2 random_k10_s3_Fixed95 320
+Done random_k10_s3_Fixed95 seconds 2.84 acc 0.9476 F1 0.9319
+Start 2 random_k10_s3_AcceptAll 320
+Done random_k10_s3_AcceptAll seconds 3.19 acc 0.9429 F1 0.9252
+Start 2 random_k30_s3_Fixed95 320
+Done random_k30_s3_Fixed95 seconds 2.76 acc 0.9524 F1 0.9384
+Start 2 random_k30_s3_AcceptAll 320
+Done random_k30_s3_AcceptAll seconds 2.97 acc 0.9476 F1 0.9319
+Start 2 random_k60_s3_Fixed95 320
+Done random_k60_s3_Fixed95 seconds 2.98 acc 0.9429 F1 0.9252
+Start 2 random_k60_s3_AcceptAll 320
+Done random_k60_s3_AcceptAll seconds 3.28 acc 0.9524 F1 0.9384
+Start 2 full_kall_s3_CNN 320
+Done full_kall_s3_CNN seconds 2.55 acc 0.9476 F1 0.9319
+Start 2 single_k5_s4_CNN 320
+Done single_k5_s4_CNN seconds 2.41 acc 0.8429 F1 0.8226
+Start 2 single_k5_s4_FlexMatch 320
+Done single_k5_s4_FlexMatch seconds 3.02 acc 0.5762 F1 0.5762
+Start 2 spread_k5_s4_CNN 320
+Done spread_k5_s4_CNN seconds 2.27 acc 0.9571 F1 0.9449
+Start 2 spread_k5_s4_FlexMatch 320
+Done spread_k5_s4_FlexMatch seconds 3.25 acc 0.6952 F1 0.6520
+Start 2 random_k1_s4_Fixed95 320
+Done random_k1_s4_Fixed95 seconds 2.95 acc 0.6095 F1 0.5351
+Start 2 random_k1_s4_AcceptAll 320
+Done random_k1_s4_AcceptAll seconds 3.25 acc 0.2857 F1 0.2222
+Start 2 random_k5_s4_Fixed95 320
+Done random_k5_s4_Fixed95 seconds 3.17 acc 0.5667 F1 0.5667
+Start 2 random_k5_s4_AcceptAll 320
+Done random_k5_s4_AcceptAll seconds 3.25 acc 0.2952 F1 0.2370
+Start 2 random_k10_s4_Fixed95 320
+Done random_k10_s4_Fixed95 seconds 3.11 acc 0.7143 F1 0.7024
+Start 2 random_k10_s4_AcceptAll 320
+Done random_k10_s4_AcceptAll seconds 3.30 acc 0.7524 F1 0.7440
+Start 2 random_k30_s4_Fixed95 320
+Done random_k30_s4_Fixed95 seconds 2.92 acc 0.9714 F1 0.9639
+Start 2 random_k30_s4_AcceptAll 320
+Done random_k30_s4_AcceptAll seconds 2.97 acc 0.9762 F1 0.9701
+Start 2 random_k60_s4_Fixed95 320
+Done random_k60_s4_Fixed95 seconds 2.94 acc 0.9857 F1 0.9822
+Start 2 random_k60_s4_AcceptAll 320
+Done random_k60_s4_AcceptAll seconds 2.95 acc 0.9952 F1 0.9941
+Start 2 full_kall_s4_CNN 320
+Done full_kall_s4_CNN seconds 2.22 acc 0.9905 F1 0.9882
+Start 43 random_k5_s0_Fixed95 1600
+Done random_k5_s0_Fixed95 seconds 17.19 acc 0.5411 F1 0.5079
+Start 43 random_k5_s0_AcceptAll 1600
+Done random_k5_s0_AcceptAll seconds 14.66 acc 0.5341 F1 0.4951
+Start 43 random_k5_s0_PseudoLabel 1600
+Done random_k5_s0_PseudoLabel seconds 17.56 acc 0.4770 F1 0.4342
+Start 43 random_k15_s0_Fixed95 1600
+Done random_k15_s0_Fixed95 seconds 14.50 acc 0.8191 F1 0.7914
+Start 43 random_k15_s0_AcceptAll 1600
+Done random_k15_s0_AcceptAll seconds 13.22 acc 0.8108 F1 0.7903
+Start 43 random_k15_s0_PseudoLabel 1600
+Done random_k15_s0_PseudoLabel seconds 16.19 acc 0.7658 F1 0.7133
+Start 43 random_k30_s0_Fixed95 1600
+Done random_k30_s0_Fixed95 seconds 14.22 acc 0.8799 F1 0.8635
+Start 43 random_k30_s0_AcceptAll 1600
+Done random_k30_s0_AcceptAll seconds 15.38 acc 0.8915 F1 0.8689
+Start 43 random_k30_s0_PseudoLabel 1600
+Done random_k30_s0_PseudoLabel seconds 16.27 acc 0.8663 F1 0.8430
+Start 43 random_k60_s0_Fixed95 1600
+Done random_k60_s0_Fixed95 seconds 13.94 acc 0.9107 F1 0.8970
+Start 43 random_k60_s0_AcceptAll 1600
+Done random_k60_s0_AcceptAll seconds 13.91 acc 0.9248 F1 0.9048
+Start 43 random_k60_s0_PseudoLabel 1600
+Done random_k60_s0_PseudoLabel seconds 17.17 acc 0.9052 F1 0.8872
+Start 43 full_kall_s0_CNN 1600
+Done full_kall_s0_CNN seconds 10.42 acc 0.9418 F1 0.9148
+Start 43 random_k5_s1_Fixed95 1600
+Done random_k5_s1_Fixed95 seconds 16.14 acc 0.4883 F1 0.4489
+Start 43 random_k5_s1_AcceptAll 1600
+Done random_k5_s1_AcceptAll seconds 15.81 acc 0.4856 F1 0.4371
+Start 43 random_k5_s1_PseudoLabel 1600
+Done random_k5_s1_PseudoLabel seconds 16.83 acc 0.4395 F1 0.4189
+Start 43 random_k15_s1_Fixed95 1600
+Done random_k15_s1_Fixed95 seconds 15.62 acc 0.7566 F1 0.7514
+Start 43 random_k15_s1_AcceptAll 1600
+Done random_k15_s1_AcceptAll seconds 15.62 acc 0.7745 F1 0.7742
+Start 43 random_k15_s1_PseudoLabel 1600
+Done random_k15_s1_PseudoLabel seconds 17.08 acc 0.7201 F1 0.6862
+Start 43 random_k30_s1_Fixed95 1600
+Done random_k30_s1_Fixed95 seconds 17.20 acc 0.8798 F1 0.8630
+Start 43 random_k30_s1_AcceptAll 1600
+Done random_k30_s1_AcceptAll seconds 17.95 acc 0.8807 F1 0.8736
+Start 43 random_k30_s1_PseudoLabel 1600
+Done random_k30_s1_PseudoLabel seconds 16.14 acc 0.8466 F1 0.8268
+Start 43 random_k60_s1_Fixed95 1600
+Done random_k60_s1_Fixed95 seconds 16.86 acc 0.9149 F1 0.8987
+Start 43 random_k60_s1_AcceptAll 1600
+Done random_k60_s1_AcceptAll seconds 16.84 acc 0.9095 F1 0.8916
+Start 43 random_k60_s1_PseudoLabel 1600
+Done random_k60_s1_PseudoLabel seconds 18.74 acc 0.9003 F1 0.8828
+Start 43 full_kall_s1_CNN 1600
+Done full_kall_s1_CNN seconds 10.06 acc 0.9459 F1 0.9238
+Start 43 random_k5_s2_Fixed95 1600
+Done random_k5_s2_Fixed95 seconds 16.92 acc 0.5793 F1 0.4954
+Start 43 random_k5_s2_AcceptAll 1600
+Done random_k5_s2_AcceptAll seconds 16.84 acc 0.5943 F1 0.5166
+Start 43 random_k5_s2_PseudoLabel 1600
+Done random_k5_s2_PseudoLabel seconds 16.78 acc 0.4331 F1 0.3747
+Start 43 random_k15_s2_Fixed95 1600
+Done random_k15_s2_Fixed95 seconds 16.83 acc 0.8177 F1 0.7738
+Start 43 random_k15_s2_AcceptAll 1600
+Done random_k15_s2_AcceptAll seconds 17.03 acc 0.8397 F1 0.8067
+Start 43 random_k15_s2_PseudoLabel 1600
+Done random_k15_s2_PseudoLabel seconds 16.73 acc 0.7684 F1 0.7224
+Start 43 random_k30_s2_Fixed95 1600
+Done random_k30_s2_Fixed95 seconds 16.70 acc 0.8755 F1 0.8576
+Start 43 random_k30_s2_AcceptAll 1600
+Done random_k30_s2_AcceptAll seconds 16.98 acc 0.8943 F1 0.8821
+Start 43 random_k30_s2_PseudoLabel 1600
+Done random_k30_s2_PseudoLabel seconds 18.17 acc 0.8554 F1 0.8295
+Start 43 random_k60_s2_Fixed95 1600
+Done random_k60_s2_Fixed95 seconds 17.61 acc 0.9056 F1 0.8886
+Start 43 random_k60_s2_AcceptAll 1600
+Done random_k60_s2_AcceptAll seconds 17.03 acc 0.9208 F1 0.9027
+Start 43 random_k60_s2_PseudoLabel 1600
+Done random_k60_s2_PseudoLabel seconds 17.64 acc 0.8930 F1 0.8731
+Start 43 full_kall_s2_CNN 1600
+Done full_kall_s2_CNN seconds 10.61 acc 0.9469 F1 0.9217
+Start 43 full20_kall_s0_CNN 16650
+Done full20_kall_s0_CNN seconds 109.17 acc 0.9699 F1 0.9525
+Start 43 full20_kall_s1_CNN 16650
+Done full20_kall_s1_CNN seconds 112.03 acc 0.9659 F1 0.9525
+Start 43 full20_kall_s2_CNN 16650
+Done full20_kall_s2_CNN seconds 107.36 acc 0.9729 F1 0.9620

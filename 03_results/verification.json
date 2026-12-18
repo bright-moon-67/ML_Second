@@ -1,0 +1,26 @@
+{
+  "2": {
+    "runs": 75,
+    "verified_test_predictions": 15750,
+    "maximum_confidence_error": 4.999694769303176e-09,
+    "flexmatch_rejected": 11500,
+    "flexmatch_exposures": 512000,
+    "test_train_intersection": 0,
+    "matched_initializations": true,
+    "nested_budgets": true,
+    "all_reloaded_predictions_match": true,
+    "independent_sklearn_metrics_match": true
+  },
+  "43": {
+    "runs": 24,
+    "verified_test_predictions": 301656,
+    "maximum_confidence_error": 4.999999969612645e-09,
+    "flexmatch_rejected": 2,
+    "flexmatch_exposures": 1228800,
+    "test_train_intersection": 0,
+    "matched_initializations": true,
+    "nested_budgets": true,
+    "all_reloaded_predictions_match": true,
+    "independent_sklearn_metrics_match": true
+  }
+}

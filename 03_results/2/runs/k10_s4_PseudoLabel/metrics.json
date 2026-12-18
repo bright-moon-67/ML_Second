@@ -1,0 +1,21 @@
+{
+  "n": 2,
+  "k": 10,
+  "seed": 4,
+  "method": "PseudoLabel",
+  "steps": 320,
+  "train_seconds": 3.344000000000051,
+  "labeled": 20,
+  "unlabeled_used_pool": 490,
+  "labeled_tracks": 11,
+  "test": 210,
+  "accuracy": 0.7761904761904762,
+  "macro_f1": 0.7663960616316774,
+  "balanced_accuracy": 0.8433333333333333,
+  "acceptance": 0.9112793207168579,
+  "init_sha256": "ee734321bb83a87f3c2aa00db0a31e8cef1f435318af5f417f93b987230878f3",
+  "split_sha256": "58f14aefac36d2dbafb4707dcbbfc0d554bb4b9c5bbabbdb909b10602e07b59d",
+  "manifest_sha256": "0dc661a893a04b5d397cbb4f8d849151c9a789f68a1268958816000f40a0323b",
+  "torch": "1.10.1+cu113",
+  "device": "cuda"
+}

@@ -1,0 +1,12 @@
+{
+  "n": 2,
+  "runs": 75,
+  "predictions": 15750,
+  "max_confidence_diff": 4.999999969612645e-09,
+  "prediction_mismatches": 0,
+  "matched_splits_and_initializations": true,
+  "train_test_hash_overlap": 0,
+  "sklearn_metrics_match": true,
+  "full_label_coverage": 1.0,
+  "diversity_matched_frames_and_track_counts": true
+}

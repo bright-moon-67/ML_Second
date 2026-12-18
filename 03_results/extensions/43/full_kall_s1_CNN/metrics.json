@@ -1,0 +1,22 @@
+{
+  "n": 43,
+  "k": null,
+  "seed": 1,
+  "method": "CNN",
+  "steps": 1600,
+  "train_seconds": 10.063000000000102,
+  "labeled": 26640,
+  "unlabeled_used_pool": 0,
+  "labeled_tracks": 888,
+  "test": 12569,
+  "accuracy": 0.9458986395099053,
+  "macro_f1": 0.9238028489906894,
+  "balanced_accuracy": 0.9198856141744359,
+  "acceptance": null,
+  "init_sha256": "c56d9baa349762d26752c038a95f298b882520dd738ed5f3c12d126f2373d8c7",
+  "split_sha256": "d424294caa88a2433f9b2a2429f9aad6302e0a5119b11df5b5edf4980577ba97",
+  "manifest_sha256": "66378c97fa4ea8737c976388782eb76af2becee569c390ecfc5dc2b705f44898",
+  "torch": "1.10.1+cu113",
+  "device": "cuda",
+  "group": "full"
+}

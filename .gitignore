@@ -1,0 +1,13 @@
+# Raw dataset and prepared copies
+/00_dataset/
+/03_results/**/images.npz
+/03_results/**/labels.csv
+/03_results/**/manifest.csv
+
+# Python caches and local settings
+__pycache__/
+*.py[cod]
+.env
+.env.*
+Thumbs.db
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "n": 2,
+  "k": 5,
+  "seed": 0,
+  "method": "FlexMatch",
+  "steps": 320,
+  "train_seconds": 3.110000000000582,
+  "labeled": 10,
+  "unlabeled_used_pool": 500,
+  "labeled_tracks": 2,
+  "test": 210,
+  "accuracy": 0.4857142857142857,
+  "macro_f1": 0.4463431305536569,
+  "balanced_accuracy": 0.45499999999999996,
+  "acceptance": 0.992236316204071,
+  "init_sha256": "ad30e5c3584aa0057c2cc9d4883c203a045b869865a1e3629ec58fa6c68dade7",
+  "split_sha256": "34f4d6b5f3538964bfef8726415f3957abb07d09877e2a45a71ab17e2eefa415",
+  "manifest_sha256": "0dc661a893a04b5d397cbb4f8d849151c9a789f68a1268958816000f40a0323b",
+  "torch": "1.10.1+cu113",
+  "device": "cuda",
+  "group": "single"
+}

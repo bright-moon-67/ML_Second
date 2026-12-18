@@ -1,0 +1,199 @@
+1.10.1+cu113 cuda
+Start 2 1 0 CNN 320
+Done k01_s0_CNN seconds 7.89 acc 0.6667 F1 0.6101
+Start 2 1 0 FlexMatch 320
+Done k01_s0_FlexMatch seconds 3.03 acc 0.5333 F1 0.5327
+Start 2 1 0 PseudoLabel 320
+Done k01_s0_PseudoLabel seconds 3.44 acc 0.5714 F1 0.4582
+Start 2 5 0 CNN 320
+Done k05_s0_CNN seconds 2.09 acc 0.9238 F1 0.8978
+Start 2 5 0 FlexMatch 320
+Done k05_s0_FlexMatch seconds 2.91 acc 0.5476 F1 0.5315
+Start 2 5 0 PseudoLabel 320
+Done k05_s0_PseudoLabel seconds 3.55 acc 0.8905 F1 0.8458
+Start 2 10 0 CNN 320
+Done k10_s0_CNN seconds 2.47 acc 0.8524 F1 0.8123
+Start 2 10 0 FlexMatch 320
+Done k10_s0_FlexMatch seconds 3.23 acc 0.7476 F1 0.7318
+Start 2 10 0 PseudoLabel 320
+Done k10_s0_PseudoLabel seconds 3.38 acc 0.8810 F1 0.8300
+Start 2 30 0 CNN 320
+Done k30_s0_CNN seconds 2.09 acc 0.9238 F1 0.8978
+Start 2 30 0 FlexMatch 320
+Done k30_s0_FlexMatch seconds 2.73 acc 0.7619 F1 0.7215
+Start 2 30 0 PseudoLabel 320
+Done k30_s0_PseudoLabel seconds 3.30 acc 0.9143 F1 0.8835
+Start 2 60 0 CNN 320
+Done k60_s0_CNN seconds 2.05 acc 0.9190 F1 0.8907
+Start 2 60 0 FlexMatch 320
+Done k60_s0_FlexMatch seconds 2.72 acc 0.9381 F1 0.9185
+Start 2 60 0 PseudoLabel 320
+Done k60_s0_PseudoLabel seconds 3.30 acc 0.9143 F1 0.8835
+Start 2 1 1 CNN 320
+Done k01_s1_CNN seconds 2.16 acc 0.8476 F1 0.8309
+Start 2 1 1 FlexMatch 320
+Done k01_s1_FlexMatch seconds 2.95 acc 0.7333 F1 0.7113
+Start 2 1 1 PseudoLabel 320
+Done k01_s1_PseudoLabel seconds 3.23 acc 0.7524 F1 0.7348
+Start 2 5 1 CNN 320
+Done k05_s1_CNN seconds 2.05 acc 0.7571 F1 0.7419
+Start 2 5 1 FlexMatch 320
+Done k05_s1_FlexMatch seconds 2.64 acc 0.7476 F1 0.7376
+Start 2 5 1 PseudoLabel 320
+Done k05_s1_PseudoLabel seconds 3.20 acc 0.7571 F1 0.7419
+Start 2 10 1 CNN 320
+Done k10_s1_CNN seconds 1.98 acc 0.8095 F1 0.7825
+Start 2 10 1 FlexMatch 320
+Done k10_s1_FlexMatch seconds 2.66 acc 0.6619 F1 0.6389
+Start 2 10 1 PseudoLabel 320
+Done k10_s1_PseudoLabel seconds 3.25 acc 0.9333 F1 0.9117
+Start 2 30 1 CNN 320
+Done k30_s1_CNN seconds 1.98 acc 0.9524 F1 0.9384
+Start 2 30 1 FlexMatch 320
+Done k30_s1_FlexMatch seconds 2.67 acc 0.9143 F1 0.8835
+Start 2 30 1 PseudoLabel 320
+Done k30_s1_PseudoLabel seconds 3.22 acc 0.9333 F1 0.9117
+Start 2 60 1 CNN 320
+Done k60_s1_CNN seconds 2.05 acc 0.9333 F1 0.9117
+Start 2 60 1 FlexMatch 320
+Done k60_s1_FlexMatch seconds 2.73 acc 0.9238 F1 0.8978
+Start 2 60 1 PseudoLabel 320
+Done k60_s1_PseudoLabel seconds 3.64 acc 0.9333 F1 0.9117
+Start 2 1 2 CNN 320
+Done k01_s2_CNN seconds 2.08 acc 0.6857 F1 0.6699
+Start 2 1 2 FlexMatch 320
+Done k01_s2_FlexMatch seconds 2.62 acc 0.2857 F1 0.2222
+Start 2 1 2 PseudoLabel 320
+Done k01_s2_PseudoLabel seconds 2.98 acc 0.6476 F1 0.6344
+Start 2 5 2 CNN 320
+Done k05_s2_CNN seconds 1.86 acc 0.7476 F1 0.7209
+Start 2 5 2 FlexMatch 320
+Done k05_s2_FlexMatch seconds 2.64 acc 0.6381 F1 0.6306
+Start 2 5 2 PseudoLabel 320
+Done k05_s2_PseudoLabel seconds 2.91 acc 0.7286 F1 0.7086
+Start 2 10 2 CNN 320
+Done k10_s2_CNN seconds 1.83 acc 0.8619 F1 0.8282
+Start 2 10 2 FlexMatch 320
+Done k10_s2_FlexMatch seconds 2.58 acc 0.6476 F1 0.6412
+Start 2 10 2 PseudoLabel 320
+Done k10_s2_PseudoLabel seconds 2.67 acc 0.8000 F1 0.7750
+Start 2 30 2 CNN 320
+Done k30_s2_CNN seconds 1.81 acc 0.8381 F1 0.7996
+Start 2 30 2 FlexMatch 320
+Done k30_s2_FlexMatch seconds 2.61 acc 0.8143 F1 0.8017
+Start 2 30 2 PseudoLabel 320
+Done k30_s2_PseudoLabel seconds 2.78 acc 0.9000 F1 0.8612
+Start 2 60 2 CNN 320
+Done k60_s2_CNN seconds 1.91 acc 0.9381 F1 0.9185
+Start 2 60 2 FlexMatch 320
+Done k60_s2_FlexMatch seconds 2.83 acc 0.9429 F1 0.9252
+Start 2 60 2 PseudoLabel 320
+Done k60_s2_PseudoLabel seconds 3.25 acc 0.9429 F1 0.9252
+Start 2 1 3 CNN 320
+Done k01_s3_CNN seconds 2.22 acc 0.5048 F1 0.4930
+Start 2 1 3 FlexMatch 320
+Done k01_s3_FlexMatch seconds 2.61 acc 0.4571 F1 0.4554
+Start 2 1 3 PseudoLabel 320
+Done k01_s3_PseudoLabel seconds 3.25 acc 0.5095 F1 0.4881
+Start 2 5 3 CNN 320
+Done k05_s3_CNN seconds 2.05 acc 0.9190 F1 0.8907
+Start 2 5 3 FlexMatch 320
+Done k05_s3_FlexMatch seconds 2.75 acc 0.8429 F1 0.7608
+Start 2 5 3 PseudoLabel 320
+Done k05_s3_PseudoLabel seconds 3.48 acc 0.8905 F1 0.8458
+Start 2 10 3 CNN 320
+Done k10_s3_CNN seconds 2.23 acc 0.9286 F1 0.9048
+Start 2 10 3 FlexMatch 320
+Done k10_s3_FlexMatch seconds 2.64 acc 0.8810 F1 0.8469
+Start 2 10 3 PseudoLabel 320
+Done k10_s3_PseudoLabel seconds 3.33 acc 0.8905 F1 0.8458
+Start 2 30 3 CNN 320
+Done k30_s3_CNN seconds 2.52 acc 0.9286 F1 0.9048
+Start 2 30 3 FlexMatch 320
+Done k30_s3_FlexMatch seconds 3.33 acc 0.8667 F1 0.8187
+Start 2 30 3 PseudoLabel 320
+Done k30_s3_PseudoLabel seconds 3.20 acc 0.9286 F1 0.9048
+Start 2 60 3 CNN 320
+Done k60_s3_CNN seconds 2.02 acc 0.9286 F1 0.9048
+Start 2 60 3 FlexMatch 320
+Done k60_s3_FlexMatch seconds 2.94 acc 0.9524 F1 0.9384
+Start 2 60 3 PseudoLabel 320
+Done k60_s3_PseudoLabel seconds 3.52 acc 0.9286 F1 0.9048
+Start 2 1 4 CNN 320
+Done k01_s4_CNN seconds 2.30 acc 0.6286 F1 0.5851
+Start 2 1 4 FlexMatch 320
+Done k01_s4_FlexMatch seconds 3.27 acc 0.6333 F1 0.6319
+Start 2 1 4 PseudoLabel 320
+Done k01_s4_PseudoLabel seconds 3.70 acc 0.5857 F1 0.5251
+Start 2 5 4 CNN 320
+Done k05_s4_CNN seconds 2.53 acc 0.7762 F1 0.7644
+Start 2 5 4 FlexMatch 320
+Done k05_s4_FlexMatch seconds 2.83 acc 0.5048 F1 0.5026
+Start 2 5 4 PseudoLabel 320
+Done k05_s4_PseudoLabel seconds 3.00 acc 0.7619 F1 0.7476
+Start 2 10 4 CNN 320
+Done k10_s4_CNN seconds 1.91 acc 0.7714 F1 0.7588
+Start 2 10 4 FlexMatch 320
+Done k10_s4_FlexMatch seconds 2.58 acc 0.7381 F1 0.7306
+Start 2 10 4 PseudoLabel 320
+Done k10_s4_PseudoLabel seconds 3.34 acc 0.7762 F1 0.7664
+Start 2 30 4 CNN 320
+Done k30_s4_CNN seconds 2.98 acc 0.9286 F1 0.9048
+Start 2 30 4 FlexMatch 320
+Done k30_s4_FlexMatch seconds 3.61 acc 0.9190 F1 0.8907
+Start 2 30 4 PseudoLabel 320
+Done k30_s4_PseudoLabel seconds 3.28 acc 0.9381 F1 0.9185
+Start 2 60 4 CNN 320
+Done k60_s4_CNN seconds 2.08 acc 0.9762 F1 0.9701
+Start 2 60 4 FlexMatch 320
+Done k60_s4_FlexMatch seconds 2.73 acc 0.9952 F1 0.9941
+Start 2 60 4 PseudoLabel 320
+Done k60_s4_PseudoLabel seconds 2.94 acc 0.9810 F1 0.9762
+Start 43 5 0 CNN 1600
+Done k05_s0_CNN seconds 11.67 acc 0.4358 F1 0.4060
+Start 43 5 0 FlexMatch 1600
+Done k05_s0_FlexMatch seconds 13.98 acc 0.5341 F1 0.4951
+Start 43 15 0 CNN 1600
+Done k15_s0_CNN seconds 9.02 acc 0.7053 F1 0.6582
+Start 43 15 0 FlexMatch 1600
+Done k15_s0_FlexMatch seconds 13.91 acc 0.8108 F1 0.7903
+Start 43 30 0 CNN 1600
+Done k30_s0_CNN seconds 11.61 acc 0.8452 F1 0.8158
+Start 43 30 0 FlexMatch 1600
+Done k30_s0_FlexMatch seconds 16.97 acc 0.8915 F1 0.8689
+Start 43 60 0 CNN 1600
+Done k60_s0_CNN seconds 11.12 acc 0.8928 F1 0.8744
+Start 43 60 0 FlexMatch 1600
+Done k60_s0_FlexMatch seconds 15.52 acc 0.9252 F1 0.9024
+Start 43 5 1 CNN 1600
+Done k05_s1_CNN seconds 10.86 acc 0.3989 F1 0.3706
+Start 43 5 1 FlexMatch 1600
+Done k05_s1_FlexMatch seconds 14.33 acc 0.4856 F1 0.4371
+Start 43 15 1 CNN 1600
+Done k15_s1_CNN seconds 10.48 acc 0.7029 F1 0.6724
+Start 43 15 1 FlexMatch 1600
+Done k15_s1_FlexMatch seconds 14.31 acc 0.7745 F1 0.7742
+Start 43 30 1 CNN 1600
+Done k30_s1_CNN seconds 11.48 acc 0.8243 F1 0.8039
+Start 43 30 1 FlexMatch 1600
+Done k30_s1_FlexMatch seconds 14.36 acc 0.8807 F1 0.8736
+Start 43 60 1 CNN 1600
+Done k60_s1_CNN seconds 10.61 acc 0.8889 F1 0.8701
+Start 43 60 1 FlexMatch 1600
+Done k60_s1_FlexMatch seconds 14.62 acc 0.9095 F1 0.8916
+Start 43 5 2 CNN 1600
+Done k05_s2_CNN seconds 9.70 acc 0.3770 F1 0.3288
+Start 43 5 2 FlexMatch 1600
+Done k05_s2_FlexMatch seconds 14.23 acc 0.5943 F1 0.5166
+Start 43 15 2 CNN 1600
+Done k15_s2_CNN seconds 8.34 acc 0.6928 F1 0.6357
+Start 43 15 2 FlexMatch 1600
+Done k15_s2_FlexMatch seconds 14.03 acc 0.8397 F1 0.8067
+Start 43 30 2 CNN 1600
+Done k30_s2_CNN seconds 8.64 acc 0.8205 F1 0.7948
+Start 43 30 2 FlexMatch 1600
+Done k30_s2_FlexMatch seconds 13.99 acc 0.8943 F1 0.8821
+Start 43 60 2 CNN 1600
+Done k60_s2_CNN seconds 9.38 acc 0.8749 F1 0.8511
+Start 43 60 2 FlexMatch 1600
+Done k60_s2_FlexMatch seconds 14.03 acc 0.9208 F1 0.9027
